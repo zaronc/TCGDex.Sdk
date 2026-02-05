@@ -11,7 +11,7 @@ namespace TCGDex.Sdk.Models
         /// <summary>
         /// The Serie sets
         /// </summary>
-        public List<Set> Sets { get; set; }
+        public List<SetBrief> Sets { get; set; }
         /// <summary>
         /// The Serie unique ID
         /// </summary>
@@ -25,5 +25,17 @@ namespace TCGDex.Sdk.Models
         /// </summary>
         [JsonPropertyName("logo")]
         public string LogoBaseUrl { get; set; }
+        /// <summary>
+        /// First set of the serie
+        /// </summary>
+        public SetBrief FirstSet { get; set; }
+        /// <summary>
+        /// Last set of the serie
+        /// </summary>
+        public SetBrief LastSet { get; set; }
+        /// <summary>
+        /// Release date of the serie
+        /// </summary>
+        public string ReleaseDate { get; set; }
     }
 }

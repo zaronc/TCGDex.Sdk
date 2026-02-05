@@ -32,9 +32,9 @@ namespace TCGDex.Sdk.Models
         public string SymbolBaseUrl { get; set; }
 
         /// <summary>
-        /// The series this set is a part of
+        /// Informations about the serie
         /// </summary>
-        public List<Serie> Serie { get; set; }
+        public SerieBrief Serie { get; set; }
 
         /// <summary>
         /// The TCG Online Code

@@ -25,6 +25,6 @@ namespace TCGDex.Sdk.Models.Subs
         /// <summary>
         /// Damage the attack deals. May just be a number like '30', but can also be a multiplier like 'x20'
         /// </summary>
-        public string Damage { get; set; }
+        public int? Damage { get; set; }
     }
 }

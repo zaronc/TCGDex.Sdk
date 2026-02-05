@@ -126,7 +126,7 @@ namespace TCGDex.Sdk
 
         public Task<StringEndpoint> GetEnergyType(string energyType) => Get<StringEndpoint>("energy-types", null, energyType);
 
-        public Task<int[]> GetDexIds() => Get<int[]>("dex-ids");
+        public Task<int[]> GetDexIds(QueryOperations queryOperations = null) => Get<int[]>("dex-ids", queryOperations);
 
         public Task<StringEndpoint> GetDexId(int dexId) => Get<StringEndpoint>("dex-ids", null, dexId.ToString());
 
@@ -146,7 +146,7 @@ namespace TCGDex.Sdk
 
         public Task<StringEndpoint> GetRarity(string rarity) => Get<StringEndpoint>("rarities", null, rarity);
 
-        public Task<string[]> GetIllustrators() => Get<string[]>("illustrators");
+        public Task<string[]> GetIllustrators(QueryOperations queryOperations = null) => Get<string[]>("illustrators", queryOperations);
 
         public Task<StringEndpoint> GetIllustrator(string illustrator) =>
             Get<StringEndpoint>("illustrators", null, illustrator);

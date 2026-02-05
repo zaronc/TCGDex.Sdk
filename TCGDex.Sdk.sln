@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp_Net10", "Console
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SampleApp", "SampleApp", "{06FBE870-F365-4419-94A3-7597C8CB5DC8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TCGDex.Sdk.Tests", "TCGDex.Sdk.Tests\TCGDex.Sdk.Tests.csproj", "{B0302E0A-7235-41B8-A53D-66F2BF5B08C2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -20,6 +22,10 @@ Global
 		{497EFFFA-D4CE-44D6-A079-5542DE6ADD54}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{497EFFFA-D4CE-44D6-A079-5542DE6ADD54}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{497EFFFA-D4CE-44D6-A079-5542DE6ADD54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0302E0A-7235-41B8-A53D-66F2BF5B08C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0302E0A-7235-41B8-A53D-66F2BF5B08C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0302E0A-7235-41B8-A53D-66F2BF5B08C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0302E0A-7235-41B8-A53D-66F2BF5B08C2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{497EFFFA-D4CE-44D6-A079-5542DE6ADD54} = {06FBE870-F365-4419-94A3-7597C8CB5DC8}

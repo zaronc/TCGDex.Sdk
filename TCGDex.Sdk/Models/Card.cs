@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using System.Text.Json.Serialization;
 using TCGDex.Sdk.Models.Subs;
 
 namespace TCGDex.Sdk.Models
@@ -26,6 +27,7 @@ namespace TCGDex.Sdk.Models
         /// <summary>
         /// Card image URL without the extension and quality
         /// </summary>
+        [JsonPropertyName("image")]
         public string ImageBaseUrl { get; set; }
 
         /// <summary>

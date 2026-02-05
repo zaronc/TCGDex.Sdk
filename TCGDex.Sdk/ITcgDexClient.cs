@@ -27,7 +27,7 @@ namespace TCGDex.Sdk
         Task<StringEndpoint> GetRegulationMark(string regulationMark);
         Task<string[]> GetEnergyTypes();
         Task<StringEndpoint> GetEnergyType(string energyType);
-        Task<int[]> GetDexIds();
+        Task<int[]> GetDexIds(QueryOperations queryOperations = null);
         Task<StringEndpoint> GetDexId(int dexId);
         Task<string[]> GetTypes();
         Task<StringEndpoint> GetType(string type);
@@ -37,7 +37,7 @@ namespace TCGDex.Sdk
         Task<StringEndpoint> GetRetreat(int retreat);
         Task<string[]> GetRarities();
         Task<StringEndpoint> GetRarity(string rarity);
-        Task<string[]> GetIllustrators();
+        Task<string[]> GetIllustrators(QueryOperations queryOperations = null);
         Task<StringEndpoint> GetIllustrator(string illustrator);
         Task<int[]> GetHPs();
         Task<StringEndpoint> GetHP(int hp);
