@@ -31,20 +31,18 @@ Install-Package TCGDex.Sdk
 
 ```csharp
 using TCGDex.Sdk;
+using TCGDex.Sdk.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection;
 
 var services = new ServiceCollection();
 
-// Configure TCGDex
-services.AddSingleton(new TcgDexConfiguration
+// Configure TCGDex using the extension method
+services.AddTcgDex(options => new TcgDexConfiguration
 {
     Language = "en",
     BaseApiUri = "https://api.tcgdex.net/v2",
-    CacheTtl = 60 // Cache TTL in minutes
+    CacheTtl = 60 // Cache TTL in minutes (optional, defaults to 60)
 });
-
-services.AddHttpClient();
-services.AddScoped<ITcgDexClient, TcgDexClient>();
 
 var serviceProvider = services.BuildServiceProvider();
 var client = serviceProvider.GetRequiredService<ITcgDexClient>();

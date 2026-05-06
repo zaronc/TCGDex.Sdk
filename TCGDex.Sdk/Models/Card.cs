@@ -154,5 +154,10 @@ namespace TCGDex.Sdk.Models
         /// Booster packs containing the card (null if available in all boosters)
         /// </summary>
         public List<Booster> Boosters { get; set; }
+
+        /// <summary>
+        /// Market pricing information
+        /// </summary>
+        public Pricing Pricing { get; set; }
     }
 }

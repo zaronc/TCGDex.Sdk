@@ -2,18 +2,18 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using TCGDex.Sdk;
+using TCGDex.Sdk.Extensions.DependencyInjection;
 
 var host = new HostBuilder()
     .ConfigureServices((hostContext, services) =>
     {
-        services.AddSingleton(new TcgDexConfiguration
+        services.AddTcgDex(options => new TcgDexConfiguration
         {
             Language = "en",
-            BaseApiUri = "https://api.tcgdex.net/v2"
+            BaseApiUri = "https://api.tcgdex.net/v2",
+            CacheTtl = 60
         });
-
-        services.AddHttpClient();
-        services.AddScoped<ITcgDexClient, TcgDexClient>();
+        
         services.AddTransient<Application>();
     })
     .Build();

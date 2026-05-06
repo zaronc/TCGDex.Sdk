@@ -2,7 +2,7 @@
 {
     public class Pricing
     {
-        public TcgPlayerPricing TcgPlayer { get; set; }
+        public TcgPlayerPricing Tcgplayer { get; set; }
         public CardmarketPricing Cardmarket { get; set; }
     }
 }
